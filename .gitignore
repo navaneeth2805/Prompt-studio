@@ -1,0 +1,10 @@
+__pycache__/
+private/
+*.sqlite3
+*.sqlite3-*
+*.db
+*.partial
+*.zip
+.env
+backups/
+

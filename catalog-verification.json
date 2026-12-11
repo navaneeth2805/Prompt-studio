@@ -1,0 +1,148 @@
+{
+  "verified_full_bodies": 200000,
+  "sqlite_integrity": "ok",
+  "fts_external_content_integrity": "ok",
+  "archives": [
+    {
+      "archive": "Project_Prompt_Studio_100000_Part_06.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_100000_Part_07.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_100000_Part_08.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_100000_Part_09.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_100000_Part_10.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_10000_10_Volumes.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 10000,
+      "csv_metadata_rows": 0,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_200000_Part_11.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_200000_Part_12.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_200000_Part_13.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_200000_Part_14.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_200000_Part_15.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_200000_Part_16.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_200000_Part_17.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_200000_Part_18.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_200000_Part_19.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_200000_Part_20.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 0
+    },
+    {
+      "archive": "Project_Prompt_Studio_50000_Part_02.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 10000
+    },
+    {
+      "archive": "Project_Prompt_Studio_50000_Part_03.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 10000
+    },
+    {
+      "archive": "Project_Prompt_Studio_50000_Part_04.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 10000
+    },
+    {
+      "archive": "Project_Prompt_Studio_50000_Part_05.zip",
+      "verified_full_bodies": 10000,
+      "pdf_extracted": 0,
+      "csv_metadata_rows": 10000,
+      "original_sha256_equal_to_utf8_body": 10000
+    }
+  ],
+  "elapsed_seconds": 215.71
+}
